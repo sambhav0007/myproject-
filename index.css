@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Glass effect */
+/* Remove @apply and use standard CSS for custom styles if needed.
+   Use Tailwind utility classes directly in your HTML/JSX:
+   class="bg-white/10 backdrop-blur-lg rounded-2xl shadow-xl border border-white/20 p-6"
+*/
+/* Custom styles for .glass-panel can go here if needed */
